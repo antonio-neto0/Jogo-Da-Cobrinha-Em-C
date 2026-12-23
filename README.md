@@ -84,7 +84,7 @@ O grande diferencial técnico deste projeto é o gerenciamento de memória e pon
 #                  #
 #      ooO         #
 #                  #
-#            \$     #
+#            $     #
 #                  #
 ####################
 Pontuacao: 12 Record: 15
